@@ -1,0 +1,11 @@
+npm init -y
+npm install express -save
+npm install express -save-dev
+npm uninstall express
+
+
+------------------------------------------------------------------------
+ejs command
+To print the value of a variable
+
+<%= variableName %>

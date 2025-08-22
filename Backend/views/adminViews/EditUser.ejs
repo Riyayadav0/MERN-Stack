@@ -1,0 +1,51 @@
+<%- include('../partials/header.ejs')%>
+
+<%- include('./myNav')%> 
+<section>
+    <form action="" method="post" >
+    <table class="table table-bordered w-50 mx-auto table-danger mt-4">
+        <tbody>
+            <tr>
+                <td>User Name</td>
+                <td>
+                    <input type="text" name="unm" id=""  value="<%= user.userName %>" required minlength="3"/> </br>
+                </td>
+            </tr>
+            <tr>
+                <td>User Password</td>
+                <td>
+                    <input type="text" name="pwd" id="" value="<%= user.password %>" required minlength="3"/> </br>
+                </td>
+            </tr>
+            <tr>
+                <td>User Email</td>
+                <td>
+                    <input type="email" name="mailId" id="" value="<%= user.emailId %>" required minlength="3"/> </br>
+                </td>
+                
+            </tr>
+            <tr>
+                <td class="text-center " colspan="2">
+                   <input type="submit" name="Button" id="" placeholder="" value="update"/> 
+
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <% if(msg) { %>
+        <p class="alert alert-danger w-50 mx-auto">
+            <%= msg %>
+        </p>
+
+        <% } %>
+    </form>
+
+   
+</section>
+
+
+
+
+
+<%- include('../partials/footer.ejs')%>

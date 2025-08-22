@@ -1,0 +1,16 @@
+npm init 
+npm init -y
+npm install express -save
+npm install nodemon -save-dev
+npm uninstall moduleName
+
+
+script:
+npm run khadija
+
+
+--------------------------------------------------------------------
+ejs command:
+
+to print the vale of a variable
+    <%= variableName %>
